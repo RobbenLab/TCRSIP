@@ -19,3 +19,7 @@ Rhistory
 data/Cryo/
 test/
 input/
+TCRSIP_immune_prediction_v1_3_WIP.ipynb
+.Rhistory
+input_sequences.csv
+res/

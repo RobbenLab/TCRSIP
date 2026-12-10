@@ -1,0 +1,41 @@
+{
+  "Logistic Regression": {
+    "C": 0.06724850206557247,
+    "class_weight": null
+  },
+  "Random Forest": {
+    "class_weight": "balanced",
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "min_samples_split": 11,
+    "n_estimators": 287
+  },
+  "Gradient Boosting": {
+    "learning_rate": 0.09064850091367631,
+    "max_depth": 4,
+    "min_samples_leaf": 5,
+    "n_estimators": 283,
+    "subsample": 0.7433862914177091
+  },
+  "Support Vector Machine": {
+    "C": 25.207959530489152,
+    "class_weight": null,
+    "gamma": 0.00021147447960615738,
+    "kernel": "rbf"
+  },
+  "K-Nearest Neighbors": {
+    "n_neighbors": 6,
+    "p": 1,
+    "weights": "distance"
+  },
+  "Multilayer Perceptron": {
+    "activation": "relu",
+    "alpha": 4.207988669606632e-05,
+    "hidden_layer_sizes": [
+      50,
+      50
+    ],
+    "learning_rate_init": 0.0001994916615063395
+  }
+}
