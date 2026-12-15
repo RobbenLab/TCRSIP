@@ -3,6 +3,7 @@ TCRSIP is a tool built upon AlphaFold2 based structural inference to predict TCR
 
 | | | Date Published | Change list | Status
 | :--- | :--- | :--- | :--- | :--- |
+| TCRSIP v1.3 | [link](https://colab.research.google.com/drive/1uAj1Tzg7GbbhjXFeJ0GW8yRSThMhjFQ-?usp=sharing) | 12-14-26 | Updated folder structure, feature extraction, and prediction pipelines | Running |
 | TCRSIP v1.2 | [link](https://colab.research.google.com/drive/1pQ95DXi0mVWrrmYC9HviP0dFkgwWS6gF?usp=sharing) | 5-26-26 | Added interactive dashboard, ranking of alphafold outputs, redid the outputs, added structural evaluations | Running |
 | TCRSIP v1.1 | [link](https://colab.research.google.com/drive/1L8cF_c1xyjnIfIzjC_8hQLdj0JQe27vr?usp=sharing) | 3-29-26 | | Running |
 
